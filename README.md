@@ -648,8 +648,6 @@ C. 2,94         D. 0,53
 
 ## II.1   Thống kê mẫu   •   Phần II: 4 điểm
 
-Với bảng ghép lớp, thay mỗi khoảng bằng trung điểm. Đặt S = Σnᵢxᵢ và Q = Σnᵢxᵢ². Khi đó x̄ = S/n và s = √[(Q − S²/n)/(n−1)]. Cột cuối dùng mẫu số n.
-
 Câu 1. Điều tra 100 hộ dân cư ở một vùng để xem xét mức độ sử dụng nước sạch sinh hoạt theo đầu người (X) trong một tháng, người ta thu được bảng số liệu sau:
 
 | X(m3/người) | 1 | 2 | 3 | 4 | 7 | 8 |
@@ -658,7 +656,7 @@ Câu 1. Điều tra 100 hộ dân cư ở một vùng để xem xét mức độ
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 100   ·   S = 382   ·   Q = 1758   ·   x̄ = 3,82   ·   s (n−1) = 1,737175   ·   s (n) = 1,728468
+**Lời giải**  Trung bình mẫu = 3,82     •     Độ lệch chuẩn mẫu = 1,7372
 
 Câu 2. Cho bảng số liệu sau
 
@@ -668,7 +666,7 @@ Câu 2. Cho bảng số liệu sau
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 400   ·   S = 6816   ·   Q = 118904   ·   x̄ = 17,04   ·   s (n−1) = 2,62977   ·   s (n) = 2,626481
+**Lời giải**  Trung bình mẫu = 17,04     •     Độ lệch chuẩn mẫu = 2,6298
 
 Câu 3. Điều tra tổng thu nhập X (triệu đồng/ tháng) của một số gia đình ở một vùng dân cư, thu được số liệu sau
 
@@ -678,7 +676,7 @@ Câu 3. Điều tra tổng thu nhập X (triệu đồng/ tháng) của một s�
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 110   ·   S = 1908   ·   Q = 34574   ·   x̄ = 17,345455   ·   s (n−1) = 3,683428   ·   s (n) = 3,666647
+**Lời giải**  Trung bình mẫu = 17,3455     •     Độ lệch chuẩn mẫu = 3,6834
 
 Câu 4. Điều tra 100 cán bộ công nhân viên ở đơn vị hành chính sự nghiệp của một thành phố để xem xét mức thu nhập bình quân đầu người (X) trong một tháng, người ta thu được bảng số liệu sau:
 
@@ -688,7 +686,7 @@ Câu 4. Điều tra 100 cán bộ công nhân viên ở đơn vị hành chính 
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 100   ·   S = 850   ·   Q = 7350   ·   x̄ = 8,5   ·   s (n−1) = 1,123666   ·   s (n) = 1,118034
+**Lời giải**  Trung bình mẫu = 8,5     •     Độ lệch chuẩn mẫu = 1,1237
 
 Câu 5. Điều tra trọng lượng một loại sản phẩm (đơn vị: gam) ta thu được kết quả sau:
 
@@ -698,7 +696,7 @@ Câu 5. Điều tra trọng lượng một loại sản phẩm (đơn vị: gam)
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 95   ·   S = 1947,5   ·   Q = 45193,75   ·   x̄ = 20,5   ·   s (n−1) = 7,487578   ·   s (n) = 7,448066
+**Lời giải**  Trung bình mẫu = 20,5     •     Độ lệch chuẩn mẫu = 7,4876
 
 Câu 6. Điều tra thu nhập X (triệu đồng/ tháng) của một số hộ gia đình ở một vùng dân cư, thu được số liệu sau
 
@@ -708,7 +706,7 @@ Câu 6. Điều tra thu nhập X (triệu đồng/ tháng) của một số hộ
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 40   ·   S = 244,5   ·   Q = 1532,75   ·   x̄ = 6,1125   ·   s (n−1) = 0,990257   ·   s (n) = 0,9778
+**Lời giải**  Trung bình mẫu = 6,1125     •     Độ lệch chuẩn mẫu = 0,9903
 
 Câu 7. Nghiên cứu về nhu cầu một loại hàng hóa (kg/tháng) ở một khu vực, người ta tiến hành khảo sát về nhu cầu mặt hàng này ở 400 hộ gia đình và thu được kết quả như sau:
 
@@ -718,7 +716,7 @@ Câu 7. Nghiên cứu về nhu cầu một loại hàng hóa (kg/tháng) ở m�
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 400   ·   S = 1448   ·   Q = 6076   ·   x̄ = 3,62   ·   s (n−1) = 1,445969   ·   s (n) = 1,444161
+**Lời giải**  Trung bình mẫu = 3,62     •     Độ lệch chuẩn mẫu = 1,446
 
 Câu 8. Kết quả quan sát về X(%): hàm lượng vitamin C của một loại trái cây cho trong bảng sau đây
 
@@ -728,7 +726,7 @@ Câu 8. Kết quả quan sát về X(%): hàm lượng vitamin C của một lo�
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 100   ·   S = 1160   ·   Q = 14040   ·   x̄ = 11,6   ·   s (n−1) = 2,428784   ·   s (n) = 2,416609
+**Lời giải**  Trung bình mẫu = 11,6     •     Độ lệch chuẩn mẫu = 2,4288
 
 Câu 9. Điều tra một số cửa hàng kinh doanh mặt hàng văn phòng phẩm ở địa phương A trong tháng Giêng, người ta thu được các số liệu sau đây:
 
@@ -738,7 +736,7 @@ Câu 9. Điều tra một số cửa hàng kinh doanh mặt hàng văn phòng ph
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 121   ·   S = 2588   ·   Q = 56024   ·   x̄ = 21,38843   ·   s (n−1) = 2,364219   ·   s (n) = 2,354429
+**Lời giải**  Trung bình mẫu = 21,3884     •     Độ lệch chuẩn mẫu = 2,3642
 
 Câu 10. Để định mức thời gian gia công X (phút) một chi tiết máy người ta theo dõi ngẫu nhiên quá trình gia công một số chi tiết và thu được bảng số liệu sau:
 
@@ -748,7 +746,7 @@ Câu 10. Để định mức thời gian gia công X (phút) một chi tiết m�
 
 Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
-**Lời giải**  n = 34   ·   S = 632   ·   Q = 11968   ·   x̄ = 18,588235   ·   s (n−1) = 2,583369   ·   s (n) = 2,545095   Câu 10 có 34 chi tiết theo tổng tần số. Bảng này độc lập với câu 9 mục tỷ lệ có 35 chi tiết.
+**Lời giải**  Trung bình mẫu = 18,5882     •     Độ lệch chuẩn mẫu = 2,5834
 
 ## II.2   Ước lượng kỳ vọng   •   Phần II: 4 điểm
 
