@@ -1,8 +1,21 @@
-# MAS707 • Đề bài và lời giải
+# Xác suất thống kê MAS707 • Đề bài và lời giải
 
 [Tải bản Word đầy đủ](https://raw.githubusercontent.com/nad020807-hub/mas707-2627/main/MAS707.docx)
 
-## I.1   Quy tắc cộng và nhân
+## Thang điểm theo đề cương
+
+| Phần | Nội dung | Số câu ôn tập | Điểm |
+|---|---|---|---|
+| I | Trắc nghiệm nhiều lựa chọn | 70 | 3 điểm |
+| II | Trả lời ngắn | 64 | 4 điểm |
+| III | Tự luận | 7 | 3 điểm |
+| Tổng | Đề cương MAS707 | 141 | 10 điểm |
+
+Điểm áp dụng cho toàn bộ từng phần. Đề cương không chia điểm theo câu hoặc ý. Số câu trong bảng là số bài ôn tập, không phải số câu trong đề thi.
+
+Phụ lục gồm 20 bài từ XSTK.TỰ LUẬN, chia đều cho biến ngẫu nhiên rời rạc và liên tục. Tài liệu bổ sung không ghi thang điểm.
+
+## I.1   Quy tắc cộng và nhân   •   Phần I: 3 điểm
 
 Dấu — chỉ câu không có lựa chọn đúng.
 
@@ -86,7 +99,7 @@ C. 0.25         D. 0.15
 
 **Lời giải**  C   Xung khắc từng đôi nên xác suất ngoài hợp là 1 − 0,2 − 0,25 − 0,3 = 0,25.
 
-## I.2   Xác suất có điều kiện
+## I.2   Xác suất có điều kiện   •   Phần I: 3 điểm
 
 Chia xác suất giao cho xác suất của biến cố đã biết. Câu 9 trùng dữ kiện câu 1 nhưng thiếu lựa chọn 0,25.
 
@@ -170,7 +183,7 @@ C. 0,43         D. 0,5
 
 **Lời giải**  D   3/6 ≈ 0,5
 
-## I.3   Phân bố nhị thức
+## I.3   Phân bố nhị thức   •   Phần I: 3 điểm
 
 Với n phép thử độc lập cùng xác suất p, đặt b(n, p, k) = C(n,k) pᵏ (1−p)^(n−k).
 
@@ -254,7 +267,7 @@ C. 0,337         D. 0,375
 
 **Lời giải**  D   b(4 ; 0,5 ; 2) ≈ 0,375
 
-## I.4   Xác suất toàn phần
+## I.4   Xác suất toàn phần   •   Phần I: 3 điểm
 
 Nhân tỷ trọng từng nhóm với xác suất trong nhóm rồi cộng lại. Các số trong cột giữa tính theo phần trăm nên tích được chia cho 10 000.
 
@@ -338,7 +351,7 @@ C. 0,018         D. 0,083
 
 **Lời giải**  D   60×5 + 30×15 + 10×8 / 10 000 = 0,083
 
-## I.5   Bayes
+## I.5   Bayes   •   Phần I: 3 điểm
 
 Với dữ kiện D, đặt wᵢ = P(Hᵢ)P(D|Hᵢ). Xác suất hậu nghiệm bằng wᵢ/Σwⱼ. Khi cần dự đoán, chọn trọng số lớn nhất.
 
@@ -422,7 +435,7 @@ C. Châu Mỹ         D. Châu Á hoặc Châu Âu
 
 **Lời giải**  C   Á, Âu, Mỹ lần lượt chiếm 5/19, 6/19, 8/19. Châu Mỹ cao nhất (42,11%).
 
-## I.6   Phân bố đồng thời • Bài 1
+## I.6   Phân bố đồng thời • Bài 1   •   Phần I: 3 điểm
 
 Bài 1. Xét hiệu năng xử lý (độ lệch tín hiệu) của hai module phần cứng X và Y (đơn vị: %) trong một hệ thống nhúng có bảng phân bố xác suất đồng thời như sau:
 
@@ -476,7 +489,7 @@ C. 20         D. 890
 
 **Lời giải**  B   E(XY) = 70 + 285 + 60 = 415 nên Cov = 415 − 30 × 14,5 = −20.
 
-## I.6   Phân bố đồng thời • Bài 2
+## I.6   Phân bố đồng thời • Bài 2   •   Phần I: 3 điểm
 
 Bài 2. Xét hai thông số đo lường kỹ thuật của một thiết bị cảm biến công nghiệp: sai số nhiệt độ X (đơn vị: ) và sai số áp suất Y (đơn vị: ). Bảng phân bố xác suất đồng thời của hai biến ngẫu nhiên X và Y được cho như sau:
 
@@ -530,7 +543,7 @@ C. 0,52         D. 0,85
 
 **Lời giải**  A   E(XY) = 0,6 + 4,2 − 1 = 3,8. Suy ra ρ = −1,6/√(3,56×1,6) ≈ −0,67.
 
-## I.6   Phân bố đồng thời • Bài 3
+## I.6   Phân bố đồng thời • Bài 3   •   Phần I: 3 điểm
 
 Bài 3. Xét hai thông số kỹ thuật của một hệ thống xử lý tín hiệu số: biên độ nhiễu điện áp X (đơn vị: mV) và sai số pha Y (đơn vị: độ). Bảng phân bố xác suất đồng thời của hai biến ngẫu nhiên và được cho như sau:
 
@@ -581,7 +594,7 @@ C. <img src="math/1-45.png" width="13" alt="Công thức">         D. <img src="
 
 **Lời giải**  C   ρ = 0,32/(0,9×0,8) = 4/9.
 
-## I.6   Phân bố đồng thời • Bài 4
+## I.6   Phân bố đồng thời • Bài 4   •   Phần I: 3 điểm
 
 Bài 4. Xét quá trình kiểm định chất lượng của một dây chuyền sản xuất linh kiện điện tử. Gọi X là số lỗi phần cứng và Y là số lỗi mối hàn xuất hiện trên một sản phẩm ngẫu nhiên, bảng phân bố xác suất đồng thời của hai biến ngẫu nhiên rời rạc X và Y được cho như sau:
 
@@ -633,7 +646,7 @@ C. 2,94         D. 0,53
 
 **Lời giải**  A   ρ = 0,22/√(0,6275×0,66) ≈ 0,34.
 
-## II.1   Thống kê mẫu
+## II.1   Thống kê mẫu   •   Phần II: 4 điểm
 
 Với bảng ghép lớp, thay mỗi khoảng bằng trung điểm. Đặt S = Σnᵢxᵢ và Q = Σnᵢxᵢ². Khi đó x̄ = S/n và s = √[(Q − S²/n)/(n−1)]. Cột cuối dùng mẫu số n.
 
@@ -737,7 +750,7 @@ Hãy tìm trung bình mẫu, Độ lệch tiêu chuẩn mẫu
 
 **Lời giải**  n = 34   ·   S = 632   ·   Q = 11968   ·   x̄ = 18,588235   ·   s (n−1) = 2,583369   ·   s (n) = 2,545095   Câu 10 có 34 chi tiết theo tổng tần số. Bảng này độc lập với câu 9 mục tỷ lệ có 35 chi tiết.
 
-## II.2   Ước lượng kỳ vọng
+## II.2   Ước lượng kỳ vọng   •   Phần II: 4 điểm
 
 Dùng u theo đề và SE = s/√n. Khoảng hai phía là x̄ ± u(α/2)SE. Cận trên hoặc dưới dùng x̄ ± u(α)SE với dấu tương ứng.
 
@@ -796,7 +809,7 @@ Câu 4. Đo chiều cao X(cm) của một số cây cùng loại và cùng một
 4.3   μ ∈ [213,861393 ; 219,478607]  
 Câu 4 dùng chiều cao cây (cm) cho cả ba ý. Cụm “nhu cầu” ở hai ý cuối không khớp dữ kiện.
 
-## II.3   Ước lượng tỷ lệ
+## II.3   Ước lượng tỷ lệ   •   Phần II: 4 điểm
 
 Đặt f = số trường hợp/n và SE = √[f(1−f)/n]. Dùng f ± u×SE. Bảng ghi kết quả theo tỷ lệ, nhân 100 để đổi sang %.
 
@@ -840,7 +853,7 @@ Câu 10. Để xác định kích thước X(cm) của chi tiết do một xí n
 
 **Lời giải**  f = 55/200, SE = 0,031573, u = 1,96.   p ∈ [0,213116 ; 0,336884]
 
-## II.4   Kiểm định một tham số
+## II.4   Kiểm định một tham số   •   Phần II: 4 điểm
 
 Ký hiệu Zₚ = (f−p₀)/√[p₀(1−p₀)/n], Zμ = (x̄−μ₀)√n/s. Giá trị u(α) có xác suất đuôi phải bằng α.
 
@@ -924,7 +937,7 @@ Câu 20. Dựa vào một mẫu có kích thước n>30, trung bình <img src="m
 
 **Lời giải**  Zμ = (x̄−μ₀)√n/s.
 
-## II.5   Kiểm định hai tham số
+## II.5   Kiểm định hai tham số   •   Phần II: 4 điểm
 
 Đặt Δ bằng tham số nhóm 1 trừ nhóm 2. Với kiểm định một phía, tính thống kê tại biên Δ = 0.
 
@@ -1012,7 +1025,7 @@ Câu 20. Khảo sát tỷ lệ sản phẩm đạt tiêu chuẩn của hai dây 
 
 **Lời giải**  F = 490/900, hiệu = 0,1, Z ≈ 2,993273.
 
-## III   Tự luận đề cương
+## III   Tự luận đề cương   •   Phần III: 3 điểm
 
 Gọi X là số lần xảy ra sự kiện. Với ba phép thử độc lập, nhân ba thừa số (1−pᵢ+pᵢt). Hệ số tʲ là P(X=j). Kỳ vọng bằng tổng ba xác suất. Câu 1 giả sử các đèn độc lập, nếu thiếu giả thiết này thì chưa xác định được phân bố và mốt.
 
@@ -1058,7 +1071,7 @@ Câu 3. Một thiết bị gồm 3 bộ phận hoạt động độc lập với
 
 **Lời giải**  E(X) = 0,9.   Trung bình 0,9 bộ phận hỏng. P(X≤2) = 1−0,024 = 0,976.
 
-## III   Mật độ liên tục
+## III   Mật độ liên tục   •   Phần III: 3 điểm
 
 Viết mật độ bằng k·g(x) trên [a,b] và bằng 0 bên ngoài. Đặt G′ = g, H′ = xg. Khi đó k = 1/[G(b)−G(a)], P(l<X<r) = k[G(r)−G(l)] và E(X) = k[H(b)−H(a)]. Các đầu mút có xác suất bằng 0.
 
@@ -1113,7 +1126,7 @@ Câu 7. Nhu cầu hàng năm về loại hàng A là biến ngẫu nhiên liên 
 **Lời giải**  G(x) = 30x²/2−x³/3     ·     H(x) = 30x³/3−x⁴/4  
 [0, 30] ⇒ k = 1/4500.   P(0 < X < 10) ≈ 0,259259.   E(X) ≈ 15 nghìn SP
 
-## IV   XSTK.TỰ LUẬN • Rời rạc
+## Phụ lục A   /   Biến ngẫu nhiên rời rạc
 
 Dùng cách nhân đa thức ở phần 03. Ví dụ câu 1, hệ số t² là 0,1×0,2×0,85 + 0,1×0,8×0,15 + 0,9×0,2×0,15 = 0,056.
 
@@ -1121,11 +1134,11 @@ Với Pⱼ = P(X=j), giả sử biến cố cuối không xảy ra khi X=0 vì �
 
 Câu 1: Một sản phẩm được sản xuất gồm 3 bộ phận độc lập. Xác suất các bộ phận 1, 2, 3 bị lỗi lần lượt là 0,1; 0,2; 0,15.
 
-Lập bảng phân bố xác suất cho số bộ phận bị lỗi của sản phẩm.
+1) Lập bảng phân bố xác suất cho số bộ phận bị lỗi của sản phẩm.
 
-Tìm số bộ phận lỗi trung bình trên mỗi sản phẩm.
+2) Tìm số bộ phận lỗi trung bình trên mỗi sản phẩm.
 
-Nếu sản phẩm có 1 bộ phận bị lỗi thì xác suất bị loại là 30%; nếu có 2 bộ phận bị lỗi thì xác suất bị loại là 80%; nếu cả 3 bộ phận bị lỗi thì chắc chắn bị loại. Tính xác suất để một sản phẩm bất kỳ bị loại.
+3) Nếu sản phẩm có 1 bộ phận bị lỗi thì xác suất bị loại là 30%; nếu có 2 bộ phận bị lỗi thì xác suất bị loại là 80%; nếu cả 3 bộ phận bị lỗi thì chắc chắn bị loại. Tính xác suất để một sản phẩm bất kỳ bị loại.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1136,11 +1149,11 @@ Nếu sản phẩm có 1 bộ phận bị lỗi thì xác suất bị loại là
 
 Câu 2: Một bệnh nhân đến khám bệnh phải qua 3 phòng xét nghiệm độc lập. Xác suất để bệnh nhân có kết quả bất thường ở phòng 1, phòng 2 và phòng 3 tương ứng là 0,2; 0,3 và 0,25.
 
-Lập bảng phân bố xác suất cho số phòng xét nghiệm mà bệnh nhân có kết quả bất thường.
+1) Lập bảng phân bố xác suất cho số phòng xét nghiệm mà bệnh nhân có kết quả bất thường.
 
-Tìm thời gian làm việc trung bình mà bác sĩ phải dành cho bệnh nhân này, biết mỗi phòng có kết quả bất thường khiến bác sĩ mất thêm trung bình 5 phút xử lý.
+2) Tìm thời gian làm việc trung bình mà bác sĩ phải dành cho bệnh nhân này, biết mỗi phòng có kết quả bất thường khiến bác sĩ mất thêm trung bình 5 phút xử lý.
 
-Nếu có 1 xét nghiệm bất thường thì xác suất bệnh nhân phải nhập viện là 10%; nếu có 2 xét nghiệm bất thường thì xác suất nhập viện là 60%; nếu cả 3 xét nghiệm bất thường thì xác suất nhập viện là 95%. Tính xác suất bệnh nhân đó phải nhập viện.
+3) Nếu có 1 xét nghiệm bất thường thì xác suất bệnh nhân phải nhập viện là 10%; nếu có 2 xét nghiệm bất thường thì xác suất nhập viện là 60%; nếu cả 3 xét nghiệm bất thường thì xác suất nhập viện là 95%. Tính xác suất bệnh nhân đó phải nhập viện.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1151,11 +1164,11 @@ Nếu có 1 xét nghiệm bất thường thì xác suất bệnh nhân phải n
 
 Câu 3: Một xạ thủ bắn lần lượt 3 viên đạn vào một mục tiêu độc lập nhau. Xác suất trúng đích ở lần bắn thứ nhất, thứ hai và thứ ba tương ứng là 0,7; 0,8; 0,6.
 
-Lập bảng phân bố xác suất cho số viên đạn trúng đích của xạ thủ.
+1) Lập bảng phân bố xác suất cho số viên đạn trúng đích của xạ thủ.
 
-Số viên đạn trúng đích có khả năng xảy ra nhất là bao nhiêu?
+2) Số viên đạn trúng đích có khả năng xảy ra nhất là bao nhiêu?
 
-Nếu trúng 1 viên thì xác suất mục tiêu bị tiêu diệt là 20%; nếu trúng 2 viên thì xác suất tiêu diệt là 70%; nếu trúng cả 3 viên thì chắc chắn mục tiêu bị tiêu diệt. Tính xác suất để mục tiêu bị tiêu diệt.
+3) Nếu trúng 1 viên thì xác suất mục tiêu bị tiêu diệt là 20%; nếu trúng 2 viên thì xác suất tiêu diệt là 70%; nếu trúng cả 3 viên thì chắc chắn mục tiêu bị tiêu diệt. Tính xác suất để mục tiêu bị tiêu diệt.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1166,11 +1179,11 @@ Nếu trúng 1 viên thì xác suất mục tiêu bị tiêu diệt là 20%; n�
 
 Câu 4: Một nhân viên tư vấn thực hiện 3 cuộc gọi bán hàng độc lập trong một buổi sáng. Xác suất chốt đơn thành công ở cuộc gọi thứ nhất, thứ hai và thứ ba lần lượt là 0,25; 0,4 và 0,2.
 
-Lập bảng phân bố xác suất cho số đơn hàng chốt thành công trong buổi sáng.
+1) Lập bảng phân bố xác suất cho số đơn hàng chốt thành công trong buổi sáng.
 
-Mỗi đơn hàng chốt thành công đem lại cho nhân viên tiền thưởng là 100 nghìn đồng. Tính số tiền thưởng trung bình nhân viên đó nhận được trong buổi sáng.
+2) Mỗi đơn hàng chốt thành công đem lại cho nhân viên tiền thưởng là 100 nghìn đồng. Tính số tiền thưởng trung bình nhân viên đó nhận được trong buổi sáng.
 
-Nếu chốt được 1 đơn thì xác suất nhân viên đạt chỉ tiêu ngày là 40%; nếu chốt được 2 đơn thì xác suất đạt chỉ tiêu là 85%; nếu chốt được 3 đơn thì chắc chắn đạt chỉ tiêu. Tính xác suất nhân viên đó đạt chỉ tiêu ngày.
+3) Nếu chốt được 1 đơn thì xác suất nhân viên đạt chỉ tiêu ngày là 40%; nếu chốt được 2 đơn thì xác suất đạt chỉ tiêu là 85%; nếu chốt được 3 đơn thì chắc chắn đạt chỉ tiêu. Tính xác suất nhân viên đó đạt chỉ tiêu ngày.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1181,11 +1194,11 @@ Nếu chốt được 1 đơn thì xác suất nhân viên đạt chỉ tiêu ng
 
 Câu 5: Một nhà đầu tư mua 3 mã cổ phiếu độc lập A, B, C. Xác suất để các mã cổ phiếu này tăng giá trong ngày tương ứng là 0,6; 0,5 và 0,4.
 
-Lập bảng phân bố xác suất cho số mã cổ phiếu tăng giá trong ngày.
+1) Lập bảng phân bố xác suất cho số mã cổ phiếu tăng giá trong ngày.
 
-Số mã cổ phiếu tăng giá có khả năng xảy ra nhất là bao nhiêu?
+2) Số mã cổ phiếu tăng giá có khả năng xảy ra nhất là bao nhiêu?
 
-Nếu có 1 mã tăng giá thì xác suất tổng danh mục đầu tư thu về có lãi là 30%; nếu có 2 mã tăng giá thì xác suất thu có lãi là 80%; nếu cả 3 mã tăng giá thì chắc chắn thu có lãi. Tính xác suất để danh mục đầu tư của người đó thu về có lãi.
+3) Nếu có 1 mã tăng giá thì xác suất tổng danh mục đầu tư thu về có lãi là 30%; nếu có 2 mã tăng giá thì xác suất thu có lãi là 80%; nếu cả 3 mã tăng giá thì chắc chắn thu có lãi. Tính xác suất để danh mục đầu tư của người đó thu về có lãi.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1196,11 +1209,11 @@ Nếu có 1 mã tăng giá thì xác suất tổng danh mục đầu tư thu v�
 
 Câu 6: Một ngôi nhà được trang bị 3 cảm biến an ninh độc lập ở cửa trước, cửa sau và cửa sổ. Xác suất để các cảm biến này phát tín hiệu báo động sai trong một ngày tương ứng là 0,05; 0,1 và 0,08.
 
-Lập bảng phân bố xác suất cho số lần báo động sai của hệ thống trong ngày.
+1) Lập bảng phân bố xác suất cho số lần báo động sai của hệ thống trong ngày.
 
-Mỗi lần báo động sai khiến chủ nhà tốn trung bình 5 phút kiểm tra. Tính thời gian trung bình chủ nhà phải bỏ ra vì báo động sai trong ngày.
+2) Mỗi lần báo động sai khiến chủ nhà tốn trung bình 5 phút kiểm tra. Tính thời gian trung bình chủ nhà phải bỏ ra vì báo động sai trong ngày.
 
-Nếu có 1 báo động sai thì xác suất chủ nhà phải thay pin thiết bị là 20%; nếu có 2 báo động sai thì xác suất là 60%; nếu có 3 báo động sai thì xác suất là 90%. Tính xác suất chủ nhà phải thay pin thiết bị trong ngày.
+3) Nếu có 1 báo động sai thì xác suất chủ nhà phải thay pin thiết bị là 20%; nếu có 2 báo động sai thì xác suất là 60%; nếu có 3 báo động sai thì xác suất là 90%. Tính xác suất chủ nhà phải thay pin thiết bị trong ngày.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1211,11 +1224,11 @@ Nếu có 1 báo động sai thì xác suất chủ nhà phải thay pin thiết
 
 Câu 7: Một nhà máy sản xuất linh kiện điện tử kiểm tra độc lập 3 sản phẩm. Xác suất để mỗi sản phẩm đạt tiêu chuẩn chất lượng lần lượt là 0,7; 0,8; 0,6.
 
-Lập bảng phân bố xác suất của số sản phẩm đạt tiêu chuẩn chất lượng.
+1) Lập bảng phân bố xác suất của số sản phẩm đạt tiêu chuẩn chất lượng.
 
-Số sản phẩm đạt tiêu chuẩn chất lượng có khả năng xảy ra nhất là bao nhiêu?
+2) Số sản phẩm đạt tiêu chuẩn chất lượng có khả năng xảy ra nhất là bao nhiêu?
 
-Với mỗi sản phẩm đạt tiêu chuẩn chất lượng, nhà máy thu được lợi nhuận 300 nghìn đồng. Tính lợi nhuận trung bình thu được từ 3 sản phẩm.
+3) Với mỗi sản phẩm đạt tiêu chuẩn chất lượng, nhà máy thu được lợi nhuận 300 nghìn đồng. Tính lợi nhuận trung bình thu được từ 3 sản phẩm.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1226,11 +1239,11 @@ Với mỗi sản phẩm đạt tiêu chuẩn chất lượng, nhà máy thu đ�
 
 Câu 8: Một xe tải chở hàng phải trải qua 3 trạm kiểm soát tải trọng độc lập trên quốc lộ. Xác suất để xe bị dừng lại kiểm tra tại các trạm lần lượt là 0,2; 0,3 và 0,15.
 
-Lập bảng phân bố xác suất cho số trạm kiểm soát xe bị dừng lại.
+1) Lập bảng phân bố xác suất cho số trạm kiểm soát xe bị dừng lại.
 
-Biết mỗi lần bị dừng kiểm tra, xe phải mất trung bình 8 phút xử lý thủ tục. Tính thời gian trễ trung bình của chuyến xe do bị kiểm tra.
+2) Biết mỗi lần bị dừng kiểm tra, xe phải mất trung bình 8 phút xử lý thủ tục. Tính thời gian trễ trung bình của chuyến xe do bị kiểm tra.
 
-Nếu xe bị dừng 1 trạm thì xác suất giao hàng trễ hẹn là 25%; nếu bị dừng 2 trạm thì xác suất trễ hẹn là 75%; nếu bị dừng cả 3 trạm thì chắc chắn trễ hẹn. Tính xác suất để chuyến xe bị giao hàng trễ hẹn.
+3) Nếu xe bị dừng 1 trạm thì xác suất giao hàng trễ hẹn là 25%; nếu bị dừng 2 trạm thì xác suất trễ hẹn là 75%; nếu bị dừng cả 3 trạm thì chắc chắn trễ hẹn. Tính xác suất để chuyến xe bị giao hàng trễ hẹn.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1241,11 +1254,11 @@ Nếu xe bị dừng 1 trạm thì xác suất giao hàng trễ hẹn là 25%; n
 
 Câu 9: Một công ty duy trì 3 máy chủ độc lập chạy song song. Xác suất để máy chủ 1; 2; 3 gặp sự cố trong một tháng tương ứng là 0,1; 0,2 và 0,05.
 
-Lập bảng phân bố xác suất cho số máy chủ gặp sự cố trong tháng.
+1) Lập bảng phân bố xác suất cho số máy chủ gặp sự cố trong tháng.
 
-Mỗi máy chủ gặp sự cố làm công ty tốn chi phí sửa chữa trung bình là 5 triệu đồng. Tính chi phí sửa chữa máy chủ trung bình trong tháng của công ty.
+2) Mỗi máy chủ gặp sự cố làm công ty tốn chi phí sửa chữa trung bình là 5 triệu đồng. Tính chi phí sửa chữa máy chủ trung bình trong tháng của công ty.
 
-Nếu 1 máy chủ gặp sự cố thì xác suất toàn bộ hệ thống bị chậm là 40%; nếu 2 máy chủ gặp sự cố thì xác suất hệ thống bị chậm là 90%; nếu cả 3 máy chủ gặp sự cố thì chắc chắn hệ thống bị chậm Tính xác suất để hệ thống của công ty bị chậm trong tháng.
+3) Nếu 1 máy chủ gặp sự cố thì xác suất toàn bộ hệ thống bị chậm là 40%; nếu 2 máy chủ gặp sự cố thì xác suất hệ thống bị chậm là 90%; nếu cả 3 máy chủ gặp sự cố thì chắc chắn hệ thống bị chậm Tính xác suất để hệ thống của công ty bị chậm trong tháng.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1256,11 +1269,11 @@ Nếu 1 máy chủ gặp sự cố thì xác suất toàn bộ hệ thống bị
 
 Câu 10: Một ứng viên tham gia phỏng vấn gồm 3 vòng độc lập. Xác suất ứng viên vượt qua từng vòng lần lượt là 0,6; 0,4 và 0,3.
 
-Lập bảng phân bố xác suất của số vòng ứng viên vượt qua.
+1) Lập bảng phân bố xác suất của số vòng ứng viên vượt qua.
 
-Mỗi vòng vượt qua, ứng viên được cộng 1,2 điểm vào tổng điểm đánh giá. Tính số điểm cộng thêm trung bình mà ứng viên nhận được.
+2) Mỗi vòng vượt qua, ứng viên được cộng 1,2 điểm vào tổng điểm đánh giá. Tính số điểm cộng thêm trung bình mà ứng viên nhận được.
 
-Nếu vượt qua 1 vòng, xác suất ứng viên được tuyển dụng là 30%; nếu vượt qua 2 vòng, xác suất là 80%; nếu vượt qua cả 3 vòng, ứng viên chắc chắn được tuyển dụng. Tính xác suất ứng viên được tuyển dụng.
+3) Nếu vượt qua 1 vòng, xác suất ứng viên được tuyển dụng là 30%; nếu vượt qua 2 vòng, xác suất là 80%; nếu vượt qua cả 3 vòng, ứng viên chắc chắn được tuyển dụng. Tính xác suất ứng viên được tuyển dụng.
 
 | X | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
@@ -1269,7 +1282,7 @@ Nếu vượt qua 1 vòng, xác suất ứng viên được tuyển dụng là 3
 **Lời giải**  E(X) = 1,3.   Ý 2. 1,2×1,3 = 1,56 điểm  
 Ý 3. 0,3P₁ + 0,8P₂ + 1P₃ = 0,462
 
-## V   XSTK.TỰ LUẬN • Liên tục
+## Phụ lục B   /   Biến ngẫu nhiên liên tục
 
 Viết mật độ bằng k·g(x) trên [a,b] và bằng 0 bên ngoài. Đặt G′ = g, H′ = xg. Khi đó k = 1/[G(b)−G(a)], P(l<X<r) = k[G(r)−G(l)] và E(X) = k[H(b)−H(a)]. Các đầu mút có xác suất bằng 0.
 
@@ -1277,11 +1290,11 @@ Câu 1: Tỷ lệ sản phẩm đạt chuẩn chất lượng X trong một lô 
 
 <img src="math/0-1.png" width="203" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để lô hàng có tỷ lệ sản phẩm đạt chuẩn vượt quá 70%.
+2) Tính xác suất để lô hàng có tỷ lệ sản phẩm đạt chuẩn vượt quá 70%.
 
-Tính tỷ lệ sản phẩm đạt chuẩn trung bình của các lô hàng.
+3) Tính tỷ lệ sản phẩm đạt chuẩn trung bình của các lô hàng.
 
 **Lời giải**  G(x) = x²/2−2x³/3+x⁴/4     ·     H(x) = x³/3−2x⁴/4+x⁵/5  
 [0, 1] ⇒ k = 12.   P(0,7 < X < 1) ≈ 0,0837.   E(X) ≈ 0,4  (40%)
@@ -1290,11 +1303,11 @@ Câu 2: Thời gian X (phút) mà một hành khách phải chờ xe buýt tại
 
 <img src="math/0-2.png" width="218" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để hành khách đó phải chờ ít nhất 10 phút.
+2) Tính xác suất để hành khách đó phải chờ ít nhất 10 phút.
 
-Tìm thời gian chờ trung bình của hành khách.
+3) Tìm thời gian chờ trung bình của hành khách.
 
 **Lời giải**  G(x) = 400x−x³/3     ·     H(x) = 400x²/2−x⁴/4  
 [0, 20] ⇒ k = 3/16000.   P(10 < X < 20) ≈ 0,3125.   E(X) ≈ 7,5 phút
@@ -1303,11 +1316,11 @@ Câu 3: Tuổi thọ X (năm) của một linh kiện điện tử trong thiết
 
 <img src="math/0-3.png" width="194" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để linh kiện đó hoạt động tốt trong khoảng từ 0,5 đến 1,5 năm.
+2) Tính xác suất để linh kiện đó hoạt động tốt trong khoảng từ 0,5 đến 1,5 năm.
 
-Tính tuổi thọ trung bình của linh kiện điện tử này.
+3) Tính tuổi thọ trung bình của linh kiện điện tử này.
 
 **Lời giải**  G(x) = 2x²/2−x³/3     ·     H(x) = 2x³/3−x⁴/4  
 [0, 2] ⇒ k = 3/4.   P(0,5 < X < 1,5) ≈ 0,6875.   E(X) ≈ 1 năm
@@ -1316,11 +1329,11 @@ Câu 4: Tỷ lệ sử dụng nước X (so với mức tối đa cho phép) c�
 
 <img src="math/0-4.png" width="203" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để một hộ gia đình sử dụng vượt quá 50% mức tối đa.
+2) Tính xác suất để một hộ gia đình sử dụng vượt quá 50% mức tối đa.
 
-Tính tỷ lệ sử dụng nước trung bình của các hộ gia đình trong khu đô thị.
+3) Tính tỷ lệ sử dụng nước trung bình của các hộ gia đình trong khu đô thị.
 
 **Lời giải**  G(x) = x²/2−x⁴/4     ·     H(x) = x³/3−x⁵/5  
 [0, 1] ⇒ k = 4.   P(0,5 < X < 1) ≈ 0,5625.   E(X) ≈ 0,533333  (53,333333%)
@@ -1329,11 +1342,11 @@ Câu 5: Lượng mưa hàng ngày X (cm) tại một vùng trung bình trong mù
 
 <img src="math/0-5.png" width="203" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để trong một ngày lượng mưa vượt quá 0,6 cm.
+2) Tính xác suất để trong một ngày lượng mưa vượt quá 0,6 cm.
 
-Tính lượng mưa trung bình hàng ngày trong mùa mưa tại vùng này.
+3) Tính lượng mưa trung bình hàng ngày trong mùa mưa tại vùng này.
 
 **Lời giải**  G(x) = x⁴/4−x⁵/5     ·     H(x) = x⁵/5−x⁶/6  
 [0, 1] ⇒ k = 20.   P(0,6 < X < 1) ≈ 0,66304.   E(X) ≈ 0,666667 cm
@@ -1342,11 +1355,11 @@ Câu 6: Tỷ lệ tạp chất X chứa trong một bình hóa chất công nghi
 
 <img src="math/0-6.png" width="203" alt="Công thức">
 
-Tìm tham số k.
+1) Tìm tham số k.
 
-Tính xác suất để một bình hóa chất chọn ngẫu nhiên có tỷ lệ tạp chất không quá 30%.
+2) Tính xác suất để một bình hóa chất chọn ngẫu nhiên có tỷ lệ tạp chất không quá 30%.
 
-Tính tỷ lệ tạp chất trung bình trong các bình hóa chất.
+3) Tính tỷ lệ tạp chất trung bình trong các bình hóa chất.
 
 **Lời giải**  Câu 6    •    Tạp chất  
 G(x) = x−x³/3     ·     H(x) = x²/2−x⁴/4
@@ -1355,11 +1368,11 @@ Câu 7: Thời gian X (tháng) để một nhóm kỹ sư hoàn thành một mod
 
 <img src="math/0-7.png" width="224" alt="Công thức">
 
-Tìm tham số k.
+1) Tìm tham số k.
 
-Tính xác suất để nhóm hoàn thành dự án trong thời gian dưới 2,5tháng.
+2) Tính xác suất để nhóm hoàn thành dự án trong thời gian dưới 2,5tháng.
 
-Tính thời gian trung bình để nhóm hoàn thành dự án.
+3) Tính thời gian trung bình để nhóm hoàn thành dự án.
 
 **Lời giải**  Câu 7    •    Thời gian hoàn thành  
 G(x) = −3x+4x²/2−x³/3     ·     H(x) = −3x²/2+4x³/3−x⁴/4
@@ -1368,11 +1381,11 @@ Câu 8: Tỷ lệ đạt chỉ tiêu doanh số hàng ngày X của một cửa 
 
 <img src="math/0-8.png" width="203" alt="Công thức">
 
-Tìm tham số k.
+1) Tìm tham số k.
 
-Tính xác suất để cửa hàng đạt trên 75% chỉ tiêu doanh số trong ngày
+2) Tính xác suất để cửa hàng đạt trên 75% chỉ tiêu doanh số trong ngày
 
-Tính tỷ lệ đạt chỉ tiêu doanh số trung bình hàng ngày của cửa hàng.
+3) Tính tỷ lệ đạt chỉ tiêu doanh số trung bình hàng ngày của cửa hàng.
 
 **Lời giải**  Câu 8    •    Doanh số  
 G(x) = x³/3−x⁵/5     ·     H(x) = x⁴/4−x⁶/6
@@ -1381,11 +1394,11 @@ Câu 9: Tỷ lệ tổn hao năng lượng X trong hệ thống truyền tải �
 
 <img src="math/0-9.png" width="203" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để tỷ lệ tổn hao năng lượng nằm trong khoảng từ 0,1 đến 0,4.
+2) Tính xác suất để tỷ lệ tổn hao năng lượng nằm trong khoảng từ 0,1 đến 0,4.
 
-Tìm mức tổn hao năng lượng trung bình của hệ thống.
+3) Tìm mức tổn hao năng lượng trung bình của hệ thống.
 
 **Lời giải**  Câu 9    •    Tổn hao năng lượng  
 G(x) = 2x√x/3 − 2x²√x/5     ·     H(x) = 2x²√x/5 − 2x³√x/7
@@ -1394,11 +1407,11 @@ Câu 10: Tỷ lệ khách hàng quay lại mua sắm lần thứ hai tại một
 
 <img src="math/0-10.png" width="203" alt="Công thức">
 
-Tìm hằng số k.
+1) Tìm hằng số k.
 
-Tính xác suất để tỷ lệ khách hàng quay lại mua sắm đạt trên 60%.
+2) Tính xác suất để tỷ lệ khách hàng quay lại mua sắm đạt trên 60%.
 
-Tính tỷ lệ khách hàng quay lại trung bình của siêu thị trong tháng.
+3) Tính tỷ lệ khách hàng quay lại trung bình của siêu thị trong tháng.
 
 **Lời giải**  Câu 10    •    Khách quay lại  
 G(x) = x²/2+x³/3     ·     H(x) = x³/3+x⁴/4
